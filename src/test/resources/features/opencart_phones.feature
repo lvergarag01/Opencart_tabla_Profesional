@@ -13,5 +13,5 @@ Feature: Validate OpenCart product codes
       | product           | code                     |
       | MacBook           | Product Code: Product 16 |
       | iPhone            | Product Code: product 11 |
-      | Apple Cinema 30"  | Product Code: Product 15 |
+      | Apple Cinema 30   | Product Code: Product 15 |
       | Canon EOS 5D      | Product Code: Product 3  |

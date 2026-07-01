@@ -18,9 +18,9 @@ public class HomePage extends BasePage {
     }
 
     public void openProduct(String productName) {
-        WebElement product = driver.findElement(By.linkText(productName));
+        WebElement product = driver.findElement(By.partialLinkText(productName));
         click(product);
-        waitForPageTitleContains(productName.replace("_", ""));
+        waitForPageTitleContains(productName.replace("\"", ""));
     }
 
     public String getProductCode() {
