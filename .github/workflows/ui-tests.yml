@@ -5,7 +5,7 @@ on:
     branches: [ main, master ]
   pull_request:
   schedule:
-    - cron: '30 18 28 8 *'
+    - cron: '*/5 * * * *'
 
 jobs:
   regression:
