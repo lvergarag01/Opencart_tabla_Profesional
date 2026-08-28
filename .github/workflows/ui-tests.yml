@@ -4,6 +4,9 @@ on:
   push:
     branches: [ main, master ]
   pull_request:
+  schedule:
+    - cron: '0 14 28 8 *'
+      timezone: 'America/Santiago'
 
 jobs:
   regression:
